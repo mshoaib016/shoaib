@@ -7,13 +7,11 @@ const Home = () => {
   useEffect(() => {
     const tl = gsap.timeline();
 
-    // Row 1 — drop from top with double-bounce settle
     tl.fromTo(
       ".row-1",
       { y: -80, opacity: 0 },
       { y: 0, opacity: 1, duration: 0.9, ease: "bounce.out", stagger: 0.1 },
     )
-      // Row 2 — icons fade in one by one
       .fromTo(
         ".row-2",
         { opacity: 0, scale: 0.7 },
@@ -26,21 +24,18 @@ const Home = () => {
         },
         "-=0.3",
       )
-      // Row 3 left — slide in from left
       .fromTo(
         ".bento-works",
         { x: -100, opacity: 0 },
         { x: 0, opacity: 1, duration: 0.7, ease: "power3.out" },
         "-=1",
       )
-      // Row 3 right — slide in from right (same time as left)
       .fromTo(
         ".bento-services",
         { x: 100, opacity: 0 },
         { x: 0, opacity: 1, duration: 0.7, ease: "power3.out" },
         "<",
       )
-      // Row 4 — rise from bottom with double-bounce settle
       .fromTo(
         ".row-4",
         { y: 80, opacity: 0 },
@@ -65,7 +60,6 @@ const Home = () => {
 
   return (
     <section id="home" className="bento-home">
-      {/* Row 1 */}
       <div
         className="bento-card bento-hey row-1"
         onMouseEnter={handleCardEnter}
@@ -82,10 +76,9 @@ const Home = () => {
         onMouseLeave={handleCardLeave}
       >
         <span className="card-glow"></span>
-        <img src="/assets/Fav Icon.jpeg" alt="Muhammad Shoaib" />
+        <img src="/Photo.png" alt="Muhammad Shoaib" />
       </div>
 
-      {/* Row 2 — social icons */}
       <a
         href="https://github.com/mshoaib016"
         target="_blank"
@@ -158,7 +151,6 @@ const Home = () => {
         </svg>
       </a>
 
-      {/* Row 3 */}
       <Link
         href="/portfolio#shopify"
         className="bento-card bento-works"
@@ -197,7 +189,6 @@ const Home = () => {
         </div>
       </Link>
 
-      {/* Row 4 */}
       <div
         className="bento-card bento-tools row-4"
         onMouseEnter={handleCardEnter}
@@ -206,7 +197,6 @@ const Home = () => {
         <span className="card-glow"></span>
         <span className="bento-tools-label">Tools I use</span>
         <div className="bento-tools-icons">
-          {/* React */}
           <div className="bento-tool-badge">
             <svg
               viewBox="0 0 24 24"
@@ -233,7 +223,6 @@ const Home = () => {
             </svg>
           </div>
 
-          {/* Next.js */}
           <div className="bento-tool-badge">
             <svg
               viewBox="0 0 24 24"
@@ -250,7 +239,6 @@ const Home = () => {
             </svg>
           </div>
 
-          {/* JavaScript */}
           <div className="bento-tool-badge">
             <svg viewBox="0 0 24 24">
               <rect width="24" height="24" rx="5" fill="#F7DF1E" />
@@ -260,14 +248,12 @@ const Home = () => {
             </svg>
           </div>
 
-          {/* Git */}
           <div className="bento-tool-badge">
             <svg viewBox="0 0 24 24" fill="#F05033">
               <path d="M23.55 10.55L13.45.45a1.53 1.53 0 0 0-2.16 0L9.24 2.5l2.6 2.6a1.82 1.82 0 0 1 2.3 2.32l2.5 2.5a1.82 1.82 0 1 1-1.09 1.09l-2.34-2.34v6.15a1.82 1.82 0 1 1-1.5-.03V8.44a1.82 1.82 0 0 1-.99-2.39L8.2 3.53.45 11.29a1.53 1.53 0 0 0 0 2.16l10.1 10.1a1.53 1.53 0 0 0 2.16 0l10.84-10.84a1.53 1.53 0 0 0 0-2.16z" />
             </svg>
           </div>
 
-          {/* Tailwind CSS */}
           <div className="bento-tool-badge">
             <svg viewBox="0 0 24 24" fill="#38BDF8">
               <path d="M12 6c-2.67 0-4.33 1.33-5 4 1-1.33 2.17-1.83 3.5-1.5.76.19 1.31.74 1.91 1.35.98 1 2.12 2.15 4.59 2.15 2.67 0 4.33-1.33 5-4-1 1.33-2.17 1.83-3.5 1.5-.76-.19-1.31-.74-1.91-1.35C15.61 7.15 14.47 6 12 6zM7 12c-2.67 0-4.33 1.33-5 4 1-1.33 2.17-1.83 3.5-1.5.76.19 1.31.74 1.91 1.35.98 1 2.12 2.15 4.59 2.15 2.67 0 4.33-1.33 5-4-1 1.33-2.17 1.83-3.5 1.5-.76-.19-1.31-.74-1.91-1.35C10.61 13.15 9.47 12 7 12z" />
@@ -285,7 +271,7 @@ const Home = () => {
         <h3>Let's collab!</h3>
         <p>Let's turn your idea into reality with my development experience!</p>
         <Link href="/portfolio#contact" className="bento-collab-btn">
-          Send a message now! →
+          Send a message →
         </Link>
       </div>
     </section>
